@@ -5,7 +5,7 @@ sphinx-build -E -b gettext -D gettext_compact=0 -d _build/.doctrees . locales/po
 sphinx-intl update -p locales/pot -l ja
 
 ## By default, sphinx-intl uses a ./locale directory, but Sphinx uses a ./locales directory.
-mv locale/ja locales/ja
+mv locale/ja locales/
 ```
 
 # How to build Japanese documents
