@@ -1,8 +1,8 @@
 # How to generate .po files
 
 ```bash
-make gettext
-sphinx-intl update -p _build/gettext -l ja
+sphinx-build -E -b gettext -D gettext_compact=0 build/.doctrees . locales/pot
+sphinx-intl update -p locales/pot -l ja
 
 ## By default, sphinx-intl uses a ./locale directory, but Sphinx uses a ./locales directory.
 mv locale/ja locales/ja
