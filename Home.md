@@ -1,3 +1,3 @@
 Welcome to the pipenv wiki!
 
-[[Build|Build]]
+[[How to build|Build]]
