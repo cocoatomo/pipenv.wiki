@@ -1,4 +1,4 @@
 Welcome to the pipenv wiki!
 
 * [[How to build|Build]]
-* [[How to update original|Update]]
+* [[How to generate/update .pot files|Generate or Update]]
