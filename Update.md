@@ -56,7 +56,10 @@ sphinx-intl update -p locales/pot -l ja
 ## merge from original
 git fetch --all
 git checkout translate-ja
+git merge origin/translate-ja
+
 git merge --no-ff upstream/master
+git commit -m 'Update .pot files'
 git push origin translate-ja
 
 cd docs
