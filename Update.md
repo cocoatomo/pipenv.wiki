@@ -55,7 +55,9 @@ sphinx-intl update -p locales/pot -l ja
 ```bash
 ## merge from original
 git fetch --all
+git checkout translate-ja
 git merge --no-ff upstream/master
+git push origin translate-ja
 
 cd docs
 make gettext
