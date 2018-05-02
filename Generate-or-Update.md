@@ -4,8 +4,8 @@
 $ git remote -v
 origin	https://github.com/cocoatomo/pipenv.git (fetch)
 origin	https://github.com/cocoatomo/pipenv.git (push)
-upstream	https://github.com/kennethreitz/pipenv.git (fetch)
-upstream	https://github.com/kennethreitz/pipenv.git (push)
+upstream	https://github.com/pypa/pipenv.git (fetch)
+upstream	https://github.com/pypa/pipenv.git (push)
 ```
 
 ```
