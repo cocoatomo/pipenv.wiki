@@ -68,3 +68,21 @@ git push origin translate-ja
 cd locales
 tx push -s
 ```
+
+# How to update .tx/config
+
+```
+cd docs/locales
+sphinx-intl update-txconfig-resources --pot-dir pot --locale-dir . --transifex-project-name pipenv
+
+git add .tx/config
+git commit -m 'Update .tx/config file'
+git push origin translate-ja
+```
+
+# How to upload renewed .pot files
+
+```
+cd docs/locales
+tx push -s
+```
